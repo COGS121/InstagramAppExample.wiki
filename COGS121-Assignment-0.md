@@ -7,8 +7,8 @@ In  this assignment, you will set up your local environment, go over the basic c
 Create a github account (If you already have one, great!) http://github.com
 
 **Set up your programming environment:**
-* Mac users, please refer to 'Mac Setup Instructions' in the sidebar.
-* Windows users, please refer to 'Windows Setup Instructions' in the sidebar.
+* Mac users, please refer to [Mac Setup Instructions](https://github.com/COGS121/InstagramAppExample/wiki/Mac-Setup-Instructions).
+* Windows users, please refer to [Windows Setup Instructions](http://example.com/).
 * Linux users:
     * Install nodejs, git, mongodb with your favorite package manager and test it out. Then install heroku toolbelt
 https://toolbelt.heroku.com/
