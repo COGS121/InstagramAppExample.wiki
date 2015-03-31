@@ -1,4 +1,3 @@
-#Cogs 121 - Assignment 0
 *Due: TBA, 11:59pm*
 
 In  this assignment, you will set up your local environment, go over the basic concepts of node.js, express framework, databases, and front end, and create an application that uses APIs from an external source. 
