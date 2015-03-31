@@ -8,9 +8,9 @@ Create a github account (If you already have one, great!) http://github.com
 
 **Set up your programming environment:**
 
-Mac users:
+Mac users, please refer to 'Mac Setup Instructions' in the sidebar.
  
-Windows users:
+Windows users, please refer to 'Windows Setup Instructions' in the sidebar.
  
 Linux users:
 Install nodejs, git, mongodb with your favorite package manager and test it out. Then install heroku toolbelt
