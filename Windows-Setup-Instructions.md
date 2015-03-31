@@ -1,6 +1,6 @@
 ##Installing Node 
 * Download Nodejs and Install: nodejs.org
-    * Open up command prompt (Type cmd into search) and see if node –v and npm –v works. 
+    * Open up command prompt (Type cmd into search) and see if `node –v` and `npm –v` works. 
 * Download Heroku toolbelt and install it: toolbelt.heroku.com
     *  Open up Git Bash and see if heroku version works. 
     *  From now on, use all commands in Git Bash. It has same format as Unix command line
