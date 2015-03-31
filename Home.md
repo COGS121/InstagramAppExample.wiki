@@ -3,7 +3,7 @@
 
 In  this assignment, you will set up your local environment, go over the basic concepts of node.js, express framework, databases, and front end, and create an application that uses APIs from an external source. 
 
-##The Preassignment
+##Before Starting
 
 Create a github account (If you already have one, great!) http://github.com
 
