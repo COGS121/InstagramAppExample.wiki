@@ -1,20 +1,20 @@
 ##Install Xcode and Command Line Tools
-1. Download and Install Xcode:
+* Download and Install Xcode:
 https://developer.apple.com/xcode/downloads/
-2. Once installed, create an Apple developer account and then go to 
+* Once installed, create an Apple developer account and then go to 
 https://developer.apple.com/downloads/ and select Command Line Tools for Xcode (To find out which version you have, press the apple button on the top left corner and select About this mac. If it’s 10.6.x it is Snow Leopard. If it’s 10.7.x it is Lion. If it’s 10.8.x it is Mountain Lion. If it’s 10.9.x it is Mavericks). 
-3. Download and install the Command Line Tools for Xcode
+* Download and install the Command Line Tools for Xcode
 
 ##Install Homebrew
-4. Open up terminal: It’s in /Applications/Utilities/Terminal.app (Make sure you keep this handy, as you will use terminal for most of the projects!)
+* Open up terminal: It’s in /Applications/Utilities/Terminal.app (Make sure you keep this handy, as you will use terminal for most of the projects!)
  * Type `ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"`
 in a single line and press enter. It will install homebrew onto your laptop (You might need to type in administrative password). 
-5. Once homebrew is installed, type `brew doctor` and make sure it doesn’t have any problems (warnings are ok).
+* Once homebrew is installed, type `brew doctor` and make sure it doesn’t have any problems (warnings are ok).
 
 ##Install Nodejs and MongoDB
-6. Then, we want to install nodejs and mongodb through homebrew. We’ll type 
+* Then, we want to install nodejs and mongodb through homebrew. We’ll type 
 `brew install node mongodb` 
-7. Once that prompt is done, make sure they’re actually installed.
+* Once that prompt is done, make sure they’re actually installed.
 ```
 node –v
 npm –v
@@ -27,7 +27,7 @@ Then, we need to generate SSH keys for github. Login/Create a github account and
 https://help.github.com/articles/generating-ssh-keys
 
 ##Setup Heroku
-1. Download Heroku toolbelt and install it. 
+* Download Heroku toolbelt and install it. 
 https://toolbelt.heroku.com/
-2. Verify Heroku toolbelt is installed by typing
+* Verify Heroku toolbelt is installed by typing
 `heroku -–version`
