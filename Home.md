@@ -22,12 +22,15 @@ You will need to link a credit card to it to use their databases (but as long as
 http://documents.scribd.com.s3.amazonaws.com/docs/4x44sb1etc3n2j5a.pdf
 2. Fork the code from this GitHub repository to your own github account
 https://github.com/COGS121/InstagramAppExample
+3.  Setup the application.
+    * Download the repository (`git clone URL_HERE`) and run `npm install`
+    * Make sure to create a `.env` containing secret key/id fetched from Instagram
+    * Make sure that mongo is running (usually by entering `mongod` in terminal/bash/cmd)
 3. Try out this application step by step.
-Download the repository (`git clone URL_HERE`) and run `npm install`
-For each slide, there will be a commit associated to it.
+    * For each slide, there will be a commit associated to it.
 To find the commit, go to
 https://github.com/COGS121/InstagramAppExample/commits/master and hover over the commit that you want. There will be a clipboard button. Click it. In the command line (git bash, terminal), type in `git checkout` and then paste. It will paste the hash value of the commit. Press enter and you will revert to that slide/commit.
-4. Once you are done, type git checkout master to get to the latest commit.
+4. Once you are done, type `git checkout master` to get to the latest commit.
 5. Push your changes to Heroku.
     * You will need to create an `.env` file and save your secret keys to test locally. 
     * Then, you will need to create an instance on heroku and push this web app onto heroku. 
