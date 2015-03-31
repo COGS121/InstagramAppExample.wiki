@@ -9,7 +9,7 @@ Create a github account (If you already have one, great!) http://github.com
 
 **Set up your programming environment:**
 * Mac users, please refer to [Mac Setup Instructions](https://github.com/COGS121/InstagramAppExample/wiki/Mac-Setup-Instructions).
-* Windows users, please refer to [Windows Setup Instructions](http://example.com/).
+* Windows users, please refer to [Windows Setup Instructions](https://github.com/COGS121/InstagramAppExample/wiki/Windows-Setup-Instructions).
 * Linux users:
     * Install nodejs, git, mongodb with your favorite package manager and test it out. Then install heroku toolbelt
 https://toolbelt.heroku.com/
