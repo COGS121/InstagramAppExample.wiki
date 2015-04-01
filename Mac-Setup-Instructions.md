@@ -7,7 +7,7 @@ https://developer.apple.com/downloads/ and select Command Line Tools for Xcode (
 
 ##Install Homebrew
 * Open up terminal: It’s in /Applications/Utilities/Terminal.app (Make sure you keep this handy, as you will use terminal for most of the projects!)
- * Type ```ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)”```
+ * Type ```ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"```
 in a single line and press enter. It will install homebrew onto your laptop (You might need to type in administrative password). 
 * Once homebrew is installed, type `brew doctor` and make sure it doesn’t have any problems (warnings are ok).
 
