@@ -44,6 +44,6 @@ https://github.com/COGS121/InstagramAppExample/commits/master and hover over the
 Follow the submission link and choose the assignment number that you are submitting (this is Assignment 0). Enter your PID. If you are working in a team of two, also enter your partner's PID in the spaces provided. Include a link to your heroku application, and a link to your github repository.
 
 Submit here:
-Submission link will be posted here soon.
+http://tinyurl.com/c121a0turnin
 
 
