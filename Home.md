@@ -18,8 +18,8 @@ Create a heroku account (If you already have one, great!) http://heroku.com/.
 You will need to link a credit card to it to use their databases (but as long as you use the free tier, you will never get charged).
 
 ##The Assignment
-1. Read through the slides here: 
-http://documents.scribd.com.s3.amazonaws.com/docs/4x44sb1etc3n2j5a.pdf
+1. Read through the slides here (from Week 1 Discussion): 
+https://cloudup.com/cYvT7-sq5C7
 2. Fork the code from this GitHub repository to your own github account
 https://github.com/COGS121/InstagramAppExample
 3.  Setup the application.
