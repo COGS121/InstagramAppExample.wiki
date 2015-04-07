@@ -20,7 +20,7 @@ You will need to link a credit card to it to use their databases (but as long as
 ##The Assignment
 1. Read through the slides here (from Week 1 Discussion): 
 https://cloudup.com/cYvT7-sq5C7
-*** NOTE: I made a mistake when creating the slide 'Database Setup', it should be MONGOLAB_URI and NOT MONGOLAB_URL ***
+***NOTE: I made a mistake when creating the slide 'Database Setup', it should be MONGOLAB_URI and NOT MONGOLAB_URL***
 2. Fork the code from this GitHub repository to your own github account
 https://github.com/COGS121/InstagramAppExample
 3.  Setup the application.
